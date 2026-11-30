@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#24125e"/><stop offset=".55" stop-color="#6933c8"/><stop offset="1" stop-color="#b99be9"/></linearGradient></defs>
+<rect width="1200" height="700" fill="url(#g)"/>
+<circle cx="900" cy="170" r="180" fill="#ffffff" opacity=".08"/><circle cx="1030" cy="480" r="280" fill="#ffffff" opacity=".05"/>
+<text x="80" y="350" fill="#fff" font-size="72" font-family="Arial" font-weight="700">Fatec Ourinhos</text>
+<text x="84" y="425" fill="#eee" font-size="32" font-family="Arial">EVENTO</text>
+</svg>
